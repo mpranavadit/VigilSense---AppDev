@@ -1,0 +1,12 @@
+module ExpoModulesWorklets {
+  umbrella header "ExpoModulesWorklets-umbrella.h"
+
+  export *
+  module * { export * }
+}
+
+
+module ExpoModulesWorklets.Swift {
+  header "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Products/Debug-iphonesimulator/ExpoModulesWorklets/Swift Compatibility Header/ExpoModulesWorklets-Swift.h"
+  requires objc
+}

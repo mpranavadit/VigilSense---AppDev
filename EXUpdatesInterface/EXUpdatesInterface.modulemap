@@ -1,0 +1,12 @@
+module EXUpdatesInterface {
+  umbrella header "EXUpdatesInterface-umbrella.h"
+
+  export *
+  module * { export * }
+}
+
+
+module EXUpdatesInterface.Swift {
+  header "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Products/Debug-iphonesimulator/EXUpdatesInterface/Swift Compatibility Header/EXUpdatesInterface-Swift.h"
+  requires objc
+}
