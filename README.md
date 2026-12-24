@@ -1,114 +1,77 @@
-# Ward Digital Twin — ingestion server
+<div align="center">
+    <a href="https://sentry.io/?utm_source=github&utm_medium=logo" target="_blank">
+        <img src="https://sentry-brand.storage.googleapis.com/github-banners/github-sdk-cocoa.jpg" alt="Sentry for Apple">
+    </a>
+</div>
 
-Small Express API that the per-bed / per-room / per-ward hardware nodes
-(Arduino Uno Q + QRB2210) POST their computed readings to. It holds the
-Supabase **service-role** key so that key never has to live on a device —
-devices only ever know a shared `DEVICE_API_KEY`, which is far cheaper to
-rotate if a unit is lost or compromised.
+_Bad software is everywhere, and we're tired of it. Sentry is on a mission to help developers write better software faster, so we can get back to enjoying technology. If you want to join us [<kbd>**Check out our open positions**</kbd>](https://sentry.io/careers/)_
 
-The Expo app never talks to this server. It reads `patient_nodes`,
-`environmental_nodes`, and `workflow_nodes` directly via Supabase realtime
-using the public anon key (read-only).
+> [!NOTE]
+> You are currently viewing the **`v8.x`** branch which contains the latest **v8** release.
+>
+> For the upcoming **v9** release, please switch to the [`main` branch](https://github.com/getsentry/sentry-cocoa/tree/main) and refer to the [v9 CHANGELOG](https://github.com/getsentry/sentry-cocoa/blob/main/CHANGELOG.md).
 
-## Setup
+# Official Sentry SDK for iOS / tvOS / macOS / watchOS <sup>(1)</sup>
 
-```bash
-cd server
-npm install
-cp .env.example .env
-```
+[![Build](https://img.shields.io/github/actions/workflow/status/getsentry/sentry-cocoa/build.yml?branch=main)](https://github.com/getsentry/sentry-cocoa/actions/workflows/build.yml?query=branch%3Amain)
+[![codecov.io](https://codecov.io/gh/getsentry/sentry-cocoa/branch/master/graph/badge.svg)](https://codecov.io/gh/getsentry/sentry-cocoa)
+[![CocoaPods compatible](https://img.shields.io/cocoapods/v/Sentry.svg)](https://cocoapods.org/pods/Sentry)
+[![Carthage compatible](https://img.shields.io/badge/Carthage-compatible-4BC51D.svg?style=flat)](https://github.com/Carthage/Carthage)
+[![SwiftPM compatible](https://img.shields.io/badge/spm-compatible-brightgreen.svg?style=flat)](https://swift.org/package-manager)
+![platforms](https://img.shields.io/cocoapods/p/Sentry.svg?style=flat)
+[![Swift Package Index](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fgetsentry%2Fsentry-cocoa%2Fbadge%3Ftype%3Dswift-versions)](https://swiftpackageindex.com/getsentry/sentry-cocoa)
+[![Discord Chat](https://img.shields.io/discord/621778831602221064?logo=discord&logoColor=ffffff&color=7389D8)](https://discord.com/invite/sentry)
 
-Fill in:
-- `SUPABASE_URL` / `SUPABASE_SERVICE_ROLE_KEY` — Project Settings → API
-- `DEVICE_API_KEY` — any long random string; give it to every node for now
+# Installation
 
-```bash
-npm run dev
-```
+SPM is the recommended way to include Sentry into your project, but we also support [CocoaPods](https://cocoapods.org/pods/Sentry) and Carthage, and provide pre-built XCFrameworks on [our GitHub Releases page](https://github.com/getsentry/sentry-cocoa/releases).
 
-## Endpoints
+# Initialization
 
-All ingestion endpoints require header `x-device-key: <DEVICE_API_KEY>`.
+_Remember to call this as early in your application life cycle as possible_
+Ideally in `applicationDidFinishLaunching` in `AppDelegate`
 
-### `POST /api/patient-nodes`
-Upserts on `bed_id`.
-```json
-{
-  "ward_id": "WARD-3B",
-  "bed_id": "BED-101",
-  "patient_alias": "Patient Alpha",
-  "hrv_suppression_index": 0.15,
-  "spo2_percentage": 98,
-  "heart_rate_bpm": 72,
-  "anomaly_score": 12
+```swift
+import Sentry
+
+// ....
+
+SentrySDK.start { options in
+    options.dsn = "___PUBLIC_DSN___"
+    options.debug = true // Helpful to see what's going on
 }
 ```
 
-### `POST /api/environmental-nodes`
-Upserts on `room_id`.
-```json
-{
-  "ward_id": "WARD-3B",
-  "room_id": "ROOM-302",
-  "temperature_c": 24.8,
-  "relative_humidity": 68.5,
-  "air_quality_index": 85,
-  "pathogen_survival_risk": 72
-}
+```objc
+@import Sentry;
+
+// ....
+
+[SentrySDK startWithConfigureOptions:^(SentryOptions *options) {
+    options.dsn = @"___PUBLIC_DSN___";
+    options.debug = @YES; // Helpful to see what's going on
+}];
 ```
 
-### `POST /api/workflow-nodes`
-Upserts on `ward_id` (one row per ward).
-```json
-{
-  "ward_id": "WARD-3B",
-  "aggregate_motion_density": 28.4,
-  "call_bell_latency_sec": 195,
-  "staff_fatigue_index": 68
-}
-```
+For more information checkout the [docs](https://docs.sentry.io/platforms/apple).
 
-### `POST /api/fatigue-readings`
-Appends one processed staff fatigue reading. The associated signed-in Supabase
-user's UUID must be supplied as `user_id`. `eda_microsiemens` is the GSR/EDA
-sensor's **calibrated skin-conductance value in µS**, not raw ADC counts. The
-sensor or gateway is responsible for calibration and converting its output to
-microsiemens before posting.
+<sup>(1)</sup>limited symbolication support and no crash handling.
 
-```json
-{
-  "user_id": "00000000-0000-4000-8000-000000000000",
-  "recorded_at": "2026-12-19T14:32:00Z",
-  "hrv_rmssd_ms": 54.2,
-  "hrv_baseline_pct": -4.5,
-  "eda_microsiemens": 4.82,
-  "motion_variability": "normal",
-  "status": "normal"
-}
-```
+# Blog posts
 
-`recorded_at` is optional; when omitted, Supabase uses the insert time. GSR/EDA
-changes can be associated with sweat-gland activity and arousal, but should be
-interpreted over time against a personal baseline and context—not as a
-standalone stress or fatigue diagnosis.
+[Mobile Vitals - Four Metrics Every Mobile Developer Should Care About](https://blog.sentry.io/2021/08/23/mobile-vitals-four-metrics-every-mobile-developer-should-care-about/).
 
-`GET /health` — plain liveness check, no auth.
+[How to use Sentry Attachments with Mobile Applications](https://blog.sentry.io/2021/02/03/how-to-use-sentry-attachments-with-mobile-applications/?utm_source=github&utm_medium=readme&utm_campaign=sentry-cocoa).
 
-## About the schema's RLS policies
+[Close the Loop with User Feedback](https://blog.sentry.io/2021/02/16/close-the-loop-with-user-feedback/?utm_source=github&utm_medium=readme&utm_campaign=sentry-cocoa).
 
-`supabase/schema.sql` currently grants the **anon** key `INSERT`/`UPDATE` on
-all three tables (`USING (true)` / `WITH CHECK (true)`). That was fine while
-devices wrote straight to Supabase, but now that this server is the only
-writer, it's worth tightening those policies to anon **read-only** — writes
-go through `supabaseAdmin` here, which uses the service-role key and bypasses
-RLS entirely, so removing the anon write policies costs nothing functionally
-and closes off public write access to patient data:
+[A Sanity Listicle for Mobile Developers](https://blog.sentry.io/2021/03/30/a-sanity-listicle-for-mobile-developers/?utm_source=github&utm_medium=readme&utm_campaign=sentry-cocoa).
 
-```sql
-DROP POLICY "Allow anon insert patient_nodes" ON public.patient_nodes;
-DROP POLICY "Allow anon update patient_nodes" ON public.patient_nodes;
-DROP POLICY "Allow anon insert environmental_nodes" ON public.environmental_nodes;
-DROP POLICY "Allow anon update environmental_nodes" ON public.environmental_nodes;
-DROP POLICY "Allow anon insert workflow_nodes" ON public.workflow_nodes;
-DROP POLICY "Allow anon update workflow_nodes" ON public.workflow_nodes;
-```
+# Resources
+
+- [![Documentation](https://img.shields.io/badge/documentation-sentry.io-green.svg)](https://docs.sentry.io/platforms/apple/)
+- [![Discussions](https://img.shields.io/github/discussions/getsentry/sentry-cocoa.svg)](https://github.com/getsentry/sentry-cocoa/discussions)
+- [![Discord Chat](https://img.shields.io/discord/621778831602221064?logo=discord&logoColor=ffffff&color=7389D8)](https://discord.com/invite/sentry)
+- [![Stack Overflow](https://img.shields.io/badge/stack%20overflow-sentry-green.svg)](http://stackoverflow.com/questions/tagged/sentry)
+- [![Code of Conduct](https://img.shields.io/badge/code%20of%20conduct-sentry-green.svg)](https://github.com/getsentry/.github/blob/master/CODE_OF_CONDUCT.md)
+- [![Twitter Follow](https://img.shields.io/twitter/follow/getsentry?label=getsentry&style=social)](https://twitter.com/intent/follow?screen_name=getsentry)
