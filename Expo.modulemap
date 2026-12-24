@@ -4,3 +4,9 @@ module Expo {
   export *
   module * { export * }
 }
+
+
+module Expo.Swift {
+  header "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Products/Debug-iphonesimulator/Expo/Swift Compatibility Header/Expo-Swift.h"
+  requires objc
+}
