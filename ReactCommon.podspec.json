@@ -1,0 +1,73 @@
+{
+  "name": "ReactCommon",
+  "module_name": "ReactCommon",
+  "version": "0.88.2",
+  "summary": "-",
+  "homepage": "https://reactnative.dev/",
+  "license": "MIT",
+  "authors": "Meta Platforms, Inc. and its affiliates",
+  "platforms": {
+    "ios": "15.1"
+  },
+  "source": {
+    "git": "https://github.com/facebook/react-native.git",
+    "tag": "v0.88.2"
+  },
+  "header_dir": "ReactCommon",
+  "pod_target_xcconfig": {
+    "HEADER_SEARCH_PATHS": "\"$(PODS_ROOT)/Headers/Private/React-Core\" \"$(PODS_ROOT)/ReactNativeDependencies/Headers\"",
+    "USE_HEADERMAP": "YES",
+    "DEFINES_MODULE": "YES",
+    "CLANG_CXX_LANGUAGE_STANDARD": "c++20",
+    "GCC_WARN_PEDANTIC": "YES",
+    "GCC_PREPROCESSOR_DEFINITIONS": "$(inherited) RN_BUILDING=1"
+  },
+  "dependencies": {
+    "ReactNativeDependencies": [],
+    "React-Core-prebuilt": []
+  },
+  "subspecs": [
+    {
+      "name": "turbomodule",
+      "dependencies": {
+        "React-callinvoker": [
+          "0.88.2"
+        ],
+        "React-perflogger": [
+          "0.88.2"
+        ],
+        "React-jsi": [
+          "0.88.2"
+        ],
+        "React-logger": [
+          "0.88.2"
+        ],
+        "hermes-engine": []
+      },
+      "subspecs": [
+        {
+          "name": "core",
+          "source_files": "react/nativemodule/core/ReactCommon/**/*.h",
+          "pod_target_xcconfig": {
+            "HEADER_SEARCH_PATHS": "\"$(PODS_TARGET_SRCROOT)/ReactCommon\" \"$(PODS_CONFIGURATION_BUILD_DIR)/React-debug/React_debug.framework/Headers\" \"$(PODS_CONFIGURATION_BUILD_DIR)/React-debug/React_featureflags.framework/Headers\" \"$(PODS_CONFIGURATION_BUILD_DIR)/React-utils/React_utils.framework/Headers\""
+          },
+          "dependencies": {
+            "React-bridging": [],
+            "React-cxxreact": [
+              "0.88.2"
+            ],
+            "React-debug": [
+              "0.88.2"
+            ],
+            "React-featureflags": [
+              "0.88.2"
+            ],
+            "React-utils": [
+              "0.88.2"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
