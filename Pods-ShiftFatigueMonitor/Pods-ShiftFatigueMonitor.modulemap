@@ -1,0 +1,6 @@
+module Pods_ShiftFatigueMonitor {
+  umbrella header "Pods-ShiftFatigueMonitor-umbrella.h"
+
+  export *
+  module * { export * }
+}
