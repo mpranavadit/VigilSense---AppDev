@@ -1,0 +1,39 @@
+{
+  "" : {
+    "diagnostics" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/ShiftFatigueMonitor-primary.dia",
+    "emit-module-dependencies" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/ShiftFatigueMonitor-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/ShiftFatigueMonitor-primary-emit-module.dia",
+    "pch" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/ShiftFatigueMonitor-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/ShiftFatigueMonitor-primary.swiftdeps"
+  },
+  "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/Pods/Target Support Files/Pods-ShiftFatigueMonitor/ExpoModulesProvider.swift" : {
+    "const-values" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/ExpoModulesProvider.swiftconstvalues",
+    "dependencies" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/ExpoModulesProvider.d",
+    "diagnostics" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/ExpoModulesProvider.dia",
+    "index-unit-output-path" : "/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/ExpoModulesProvider.o",
+    "llvm-bc" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/ExpoModulesProvider.bc",
+    "object" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/ExpoModulesProvider.o",
+    "swift-dependencies" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/ExpoModulesProvider.swiftdeps",
+    "swiftmodule" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/ExpoModulesProvider~partial.swiftmodule"
+  },
+  "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/ShiftFatigueMonitor/AppDelegate.swift" : {
+    "const-values" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/AppDelegate.swiftconstvalues",
+    "dependencies" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/AppDelegate.d",
+    "diagnostics" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/AppDelegate.dia",
+    "index-unit-output-path" : "/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/AppDelegate.o",
+    "llvm-bc" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/AppDelegate.bc",
+    "object" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/AppDelegate.o",
+    "swift-dependencies" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/AppDelegate.swiftdeps",
+    "swiftmodule" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/AppDelegate~partial.swiftmodule"
+  },
+  "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  }
+}

@@ -1,0 +1,20 @@
+dependencies: \
+  /Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Products/Debug-iphonesimulator/EXConstants/EXConstants.modulemap \
+  /Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Products/Debug-iphonesimulator/EXManifests/EXManifests.modulemap \
+  /Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Products/Debug-iphonesimulator/EXUpdatesInterface/EXUpdatesInterface.modulemap \
+  /Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Products/Debug-iphonesimulator/Expo/Expo.modulemap \
+  /Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Products/Debug-iphonesimulator/ExpoAsset/ExpoAsset.modulemap \
+  /Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Products/Debug-iphonesimulator/ExpoDomWebView/ExpoDomWebView.modulemap \
+  /Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Products/Debug-iphonesimulator/ExpoFileSystem/ExpoFileSystem.modulemap \
+  /Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Products/Debug-iphonesimulator/ExpoFont/ExpoFont.modulemap \
+  /Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Products/Debug-iphonesimulator/ExpoKeepAwake/ExpoKeepAwake.modulemap \
+  /Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Products/Debug-iphonesimulator/ExpoLogBox/ExpoLogBox.modulemap \
+  /Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Products/Debug-iphonesimulator/ExpoModulesCore/ExpoModulesCore.modulemap \
+  /Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Products/Debug-iphonesimulator/ExpoModulesWorklets/ExpoModulesWorklets.modulemap \
+  /Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Products/Debug-iphonesimulator/ExpoSplashScreen/ExpoSplashScreen.modulemap \
+  /Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Products/Debug-iphonesimulator/ExpoStatusBar/ExpoStatusBar.modulemap \
+  /Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Products/Debug-iphonesimulator/RNSentry/RNSentry.modulemap \
+  /Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Products/Debug-iphonesimulator/expo-dev-launcher/EXDevLauncher.modulemap \
+  /Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Products/Debug-iphonesimulator/expo-dev-menu-interface/EXDevMenuInterface.modulemap \
+  /Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Products/Debug-iphonesimulator/expo-dev-menu/EXDevMenu.modulemap \
+  /Users/sushanthm/Desktop/fatigue-monitor-expo/ios/build/DerivedData/Build/Intermediates.noindex/ShiftFatigueMonitor.build/Debug-iphonesimulator/ShiftFatigueMonitor.build/DerivedSources/ShiftFatigueMonitor_vers.c
