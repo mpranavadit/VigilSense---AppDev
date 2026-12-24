@@ -1,0 +1,6 @@
+module ExpoStatusBar {
+  umbrella header "ExpoStatusBar-umbrella.h"
+
+  export *
+  module * { export * }
+}
